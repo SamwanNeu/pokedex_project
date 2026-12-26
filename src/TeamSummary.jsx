@@ -19,9 +19,7 @@ export default function TeamSummary({
     return (
         <section
             aria-label="Your team"
-            className="space-y-3 rounded-xl border
-                border-red-500 bg-red-100
-                dark:bg-slate-800 p-4">
+            className="space-y-3 p-4">
             <h3 className="text-lg font-bold">Your team</h3>
             <p role="status" className="text-sm">Team count: {members.length} / {MAX_TEAM_SIZE}</p>
             {members.length === 0 && (

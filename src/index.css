@@ -171,4 +171,8 @@
         border-slate-200 dark:border-slate-700
         bg-slate-50 dark:bg-slate-900 p-4;
     }
+
+    .topbot {
+        @apply pt-1 pb-1
+    }
 }

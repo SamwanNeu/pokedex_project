@@ -121,7 +121,7 @@ const errorClass = "text-sm text-red-700"
       <main className='flex flex-col'>
 
           <form onSubmit={handleSubmit} className='flex flex-col'>
-              <label htmlFor="pokemon-note" className='text-xl font-bold'>Pokemon</label>
+              <label htmlFor="pokemon-note" className='text-xl'>Pokemon</label>
               
               <select
                 id="notebook-pokemon"
@@ -179,7 +179,7 @@ const errorClass = "text-sm text-red-700"
             <div className="flex flex-wrap gap-2">
               <button
                 type="submit"
-                className="rounded-md bg-emerald-700 px-3 py-2 text-sm font-medium text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+                className="rounded-md bg-red-600 px-3 py-2 text-sm font-medium text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
               >
                 {editingId === null ? "Add note" : "Save changes"}
               </button>

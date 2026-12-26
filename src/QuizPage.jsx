@@ -161,11 +161,10 @@ export default function QuizPage() {
     }
 
     return (
-        <section className="space-y-6">
+        <section className="panel space-y-6 m-10">
 
             <h1 className="text-3xl font-bold">Pokémon Quiz</h1>
-            <p className="text-slate-600 dark:text-slate-400">
-                Can you identify the Pokémon from its silhouette?</p>
+            <p className="text-slate-600 dark:text-slate-400 text-4xl "> Who's that Pokémon?</p>
             <p className="text-sm text-slate-600 dark:text-slate-400">
                 Keyboard controls: Press 1–4 to select an answer
                 and Enter to continue after answering.</p>
@@ -246,7 +245,7 @@ export default function QuizPage() {
                             <p className="text-lg font-bold">
                                 {isCorrect ? "Correct!" : "Incorrect!"}</p>
                             <p className="capitalize">
-                                The Pokémon is {correctPokemon.name}!</p>
+                                It's {correctPokemon.name}!</p>
                         </div>
                     )}
 

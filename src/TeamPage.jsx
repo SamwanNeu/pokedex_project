@@ -29,13 +29,11 @@ export default function TeamPage() {
     }
 
     return (
-        <section className="space-y-6">
+        <section className="border bg-red-100 m-10 space-y-6 p-10 rounded-4xl">
 
-            <h1 className="text-3xl font-bold">
-                Team Builder
-            </h1>
+            <h1 className="text-5xl font-bold">My Team</h1>
 
-            <p className="text-slate-600 dark:text-slate-400">
+            <p className="text-slate-600 dark:text-slate-400 text-2xl">
                 Build your team of up to six Pokémon.
             </p>
 
@@ -54,22 +52,18 @@ export default function TeamPage() {
                 </button>
             </div>
 
-            <TeamAnalysis members={teamMembers} />
-
             <div className="grid grid-cols-1 sm:grid-cols-2
                 lg:grid-cols-3 gap-4">
-
                 {slots.map((pokemon, index) => (
                     <TeamSlot
                         key={index}
                         pokemon={pokemon}
                         slot={index + 1}
-                        onRemove={removeMember}
-                    />
+                        onRemove={removeMember}/>
                 ))}
-
             </div>
-            
+
+            <TeamAnalysis members={teamMembers} />
             <TeamPicker roster={roster} />
 
         </section>

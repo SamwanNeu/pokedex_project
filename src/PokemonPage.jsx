@@ -55,40 +55,41 @@ export default function PokemonPage() {
 
     return (
         <section className="space-y-4">
-
-            <div className="flex gap-4">
-                <Link to="/"
-                className="secondary-button">
-                    Back to roster
-                </Link>
-                {location.state?.from === "/team" && (
-                    <Link to="/team"
-                    className="secondary-button">
-                        Back to team
+            <div className="panel bg-red-200 mr-10 ml-10 mt-5">
+                <div className="flex gap-4 topbot">
+                    <Link to="/"
+                    className="primary-button">
+                        Back to roster
                     </Link>
-                )}
+                    {location.state?.from === "/team" && (
+                        <Link to="/team"
+                        className="primary-button">
+                            Back to team
+                        </Link>
+                    )}
+                </div>
+
+                <div className="flex justify-between gap-4 topbot">
+                    {previousPokemon && (
+                        <Link
+                            to={`/pokemon/${previousPokemon.id}`}
+                            state={location.state}
+                            className="primary-button">
+                            Previous Pokémon: {previousPokemon.name}
+                        </Link>
+                    )}
+                    {nextPokemon && (
+                        <Link
+                            to={`/pokemon/${nextPokemon.id}`}
+                            state={location.state}
+                            className="primary-button">
+                            Next Pokémon: {nextPokemon.name}
+                        </Link>
+                    )}
+                </div>
             </div>
 
-            <div className="flex justify-between gap-4">
-                {previousPokemon && (
-                    <Link
-                        to={`/pokemon/${previousPokemon.id}`}
-                        state={location.state}
-                        className="secondary-button">
-                        Previous Pokémon: {previousPokemon.name}
-                    </Link>
-                )}
-                {nextPokemon && (
-                    <Link
-                        to={`/pokemon/${nextPokemon.id}`}
-                        state={location.state}
-                        className="secondary-button">
-                        Next Pokémon: {nextPokemon.name}
-                    </Link>
-                )}
-            </div>
-
-            <div className="panel">
+            <div className="panel mr-10 ml-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                     <section className="border rounded-xl p-5 space-y-3
                         bg-white dark:bg-slate-800">

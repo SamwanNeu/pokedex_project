@@ -74,17 +74,22 @@ export default function PokemonCard({ pokemon, view = "grid" }) {
                 view === "grid"
                     ? "flex flex-col"
                     : "flex flex-col sm:flex-row sm:items-center"}`}>
-        <div className='flex flex-col justify-start'>
-            <div className="flex justify-center">
-            <img
-                src={pokemon.image}
-                alt={pokemon.name}
-                loading="lazy"
-                className={`object-contain shrink-0 ${
-                    view === "grid"
-                        ? "w-full h-40"
-                        : "w-full h-28 sm:w-28"
-                }`}/>
+        <div className={`flex w-full gap-4 ${
+                view === "grid"
+                    ? "flex-col"
+                    : "flex-row items-center"
+            }`}>
+            <div className={`flex justify-center ${
+                view === "grid" ? "order-first" : "order-last"}`}>
+                <img
+                    src={pokemon.image}
+                    alt={pokemon.name}
+                    loading="lazy"
+                    className={`object-contain shrink-0 ${
+                        view === "grid"
+                            ? "w-full h-40"
+                            : "w-28 h-28"
+                    }`}/>
             </div>
 
             <div className="flex-1 space-y-2">
@@ -96,30 +101,7 @@ export default function PokemonCard({ pokemon, view = "grid" }) {
                         <TypeBadge key={type} type={type}/>
                     ))}
                 </div>
-                <p className="text-sm font-medium">BST: {pokemon.bst}</p>
             </div>
-                
-            <div>
-                <button
-                    className="secondary-button"
-                    type="button"
-                    aria-expanded={showDetails}
-                    onClick={toggleDetails}>
-                {showDetails ? "Hide details" : "Show details"}
-                </button>
-                {showDetails && (
-                    <div className="mt-2 mb-2 text-sm">
-                        {loadingDescription && (
-                            <p>Loading description...</p>
-                        )}
-                        {descriptionError && (
-                            <p className="text-red-500">{descriptionError}</p>
-                        )}
-                        {description && <p>{description}</p>}
-                    </div>
-                )}
-            </div>
-
 
             <div className="flex flex-col gap-2">
                 <Link

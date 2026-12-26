@@ -61,7 +61,7 @@ export default function ComparePage() {
     const selectClass = "w-full border rounded-md p-3 bg-white dark:bg-slate-900";
 
     return (
-        <section className="space-y-6">
+        <section className="panel space-y-6 m-5 mr-10 ml-10">
 
             <h1 className="text-3xl font-bold">Compare Pokémon</h1>
             <p className="text-slate-600 dark:text-slate-400">

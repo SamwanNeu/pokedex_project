@@ -32,9 +32,7 @@ export default function TeamPicker({ roster }) {
                     className="border rounded-md p-3
                         bg-white dark:bg-slate-900"/>
             </label>
-
             <p role="status" className="text-sm">Showing {results.length} of {filteredPokemon.length} results</p>
-
             {isTeamFull && (
                 <p className="text-sm font-medium">Your team is full. Remove a Pokémon to add another.</p>
             )}

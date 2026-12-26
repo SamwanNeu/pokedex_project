@@ -29,7 +29,7 @@ const pokemonTypes = [
     "Steel",
     "Fairy"
 ];
-const controlClass = "border border-slate-300 rounded-md px-3 py-2 bg-white text-slate-900 dark:bg-slate-800 dark:text-white dark:border-slate-600 focus-visible:outline-2 focus-visible:outline-red-500";
+const controlClass = "border border-slate-300 rounded-md px-3 py-2 bg-white text-black dark:bg-white dark:text-black dark:border-slate-600 focus-visible:outline-2 focus-visible:outline-red-500";
 
 export default function RosterPage() {
     usePageTitle("Field Guide");
@@ -90,20 +90,22 @@ export default function RosterPage() {
     }
 
     return (
-        <main>
+        <main className="p-10">
         <h1 className="page-title p-4">Field Guide</h1>
+            <div className="p-2 bg-red-100 border-red-700 border-r-2 border-l-2 border-t-2 rounded-t-4xl dark:text-black">
             <TeamSummary
                 members={teamMembers}
                 onRemove={removeMember}
                 onClear={clearTeam}/>
-            <div className="panel flex flex-row justify-between">
+            </div>
+            <div className="flex flex-row justify-between p-5 bg-white border-black border-r-2 border-l-2 dark:text-black">
                 <div className="flex flex-row gap-2 sm:flex-row sm:items-end">
                     <label>
                     Search Pokemon
                         <input
                             value={query}
                             onChange={e => setQuery(e.target.value)}
-                            className={controlClass}/>
+                            className={controlClass} />
                     </label>
                     <button
                         onClick={() => setQuery("")}
@@ -116,6 +118,7 @@ export default function RosterPage() {
                     <label className={controlClass}>
                     Type
                         <select
+                            className="bg-white text-black dark:bg-white dark:text-black"
                             value={type}
                             onChange={e => setType(e.target.value)}>
                         {pokemonTypes.map(t => (
@@ -128,12 +131,13 @@ export default function RosterPage() {
                     <label className={controlClass}>
                     Sort
                         <select
+                            className="bg-white text-black dark:bg-white dark:text-black"
                             value={sortBy}
                             onChange={e => setSortBy(e.target.value)}>
                         <option value="id-asc">Pokedex number</option>
                         <option value="alphabet-asc">Name A-Z</option>
                         </select>
-                    </label>
+                    </label> 
                     <button
                         onClick={clearFilters}
                         className={controlClass}>
@@ -142,15 +146,15 @@ export default function RosterPage() {
                 </div>
             </div>
 
-            <section>
+            <section className="p-3 bg-red-100 border-red-700 border-r-2 border-l-2 border-b-2 rounded-b-4xl">
                 <div className="flex flex-row p-2 justify-between">
-                    <h1 className="page-title p-4">Pokémon Catalogue</h1>
+                    <h1 className="text-8xl font-bold p-4 text-red-600">Pokédex</h1>
                     <div className="flex justify-end gap-2">
                         <button
                             type="button"
                             onClick={() => setView("grid")}
                             aria-pressed={view === "grid"}
-                            className={`border rounded-md px-4 ${
+                            className={`border h-15 rounded-md px-4 ${
                                 view === "grid"
                                     ? "bg-red-600 text-white"
                                     : "bg-white dark:bg-slate-800"
@@ -161,7 +165,7 @@ export default function RosterPage() {
                             type="button"
                             onClick={() => setView("list")}
                             aria-pressed={view === "list"}
-                            className={`border rounded-md px-4 py-2 ${
+                            className={`border h-15 rounded-md px-4 py-2 ${
                                 view === "list"
                                     ? "bg-red-600 text-white"
                                     : "bg-white dark:bg-slate-800"
@@ -209,56 +213,60 @@ export default function RosterPage() {
                 )}
             </section>
 
-            {sortedRoster.length > 0 && (
-                <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-                    <button
-                        type="button"
-                        onClick={() => setCurrentPage(1)}
-                        disabled={page === 1}
-                        className="secondary-button">
-                    First
-                    </button>
+                {sortedRoster.length > 0 && (
+                    <div className="p-5 mt-3 flex flex-wrap items-center justify-center gap-3">
+                        <button
+                            type="button"
+                            onClick={() => setCurrentPage(1)}
+                            disabled={page === 1}
+                            className="primary-button">
+                        First
+                        </button>
 
-                    <button
-                        type="button"
-                        onClick={() => setCurrentPage(page - 1)}
-                        disabled={page === 1}
-                        className="secondary-button">
-                    Previous
-                    </button>
+                        <button
+                            type="button"
+                            onClick={() => setCurrentPage(page - 1)}
+                            disabled={page === 1}
+                            className="primary-button">
+                        Previous
+                        </button>
 
-                    <p role="status" className="font-medium">Page {page} of {totalPages}</p>
+                        <p role="status" className="font-medium">Page {page} of {totalPages}</p>
 
-                    <button
-                        type="button"
-                        onClick={() => setCurrentPage(page + 1)}
-                        disabled={page === totalPages}
-                        className="secondary-button">
-                    Next
-                    </button>
-                    <button
-                        type="button"
-                        onClick={() => setCurrentPage(totalPages)}
-                        disabled={page === totalPages}
-                        className="secondary-button">
-                    Last
-                    </button>
+                        <button
+                            type="button"
+                            onClick={() => setCurrentPage(page + 1)}
+                            disabled={page === totalPages}
+                            className="primary-button">
+                        Next
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => setCurrentPage(totalPages)}
+                            disabled={page === totalPages}
+                            className="primary-button">
+                        Last
+                        </button>
 
+                    </div>
+                )}
+
+            <div className="grid grid-cols-1 md:grid-cols-2">
+                <div className="panel m-5">
+                    <Section title="Trainer's Guide">
+                        <ul>
+                            <li>This pokemon is going to be accompanying you throughout your journey, so choose wisely!</li>
+                            <li>What is your favourite Pokemon type?</li>
+                            <li>Go on and start your journey into the world of Pokemon with your new buddy!</li>
+                        </ul>
+                    </Section>
                 </div>
-            )}
 
-            <div className="panel">
-                <Section title="Trainer's Guide">
-                    <p>This pokemon is going to be accompanying you throughout your journey, so choose wisely!</p>
-                    <p>What is your favourite Pokemon type?</p>
-                    <p>Go on and start your journey into the world of Pokemon with your new buddy!</p>
-                </Section>
-            </div>
-
-            <div className="p-4">
-                <Section title="Trainer note">
-                    <TrainerNote />
-                </Section>
+                <div className="panel m-5">
+                    <Section title="Trainer note">
+                        <TrainerNote />
+                    </Section>
+                </div>
             </div>
 
             <Footer />

@@ -14,10 +14,8 @@ export default function App() {
     const outletContext = { roster, dataSource, teamMembers };
 
     return (
-        <section className="space-y-8 p-4 sm:p-6 lg:p-10 min-h-screen
-                            bg-red-50 text-slate-900
-                            dark:bg-slate-950 dark:text-slate-100
-                            w-full min-w-0">
+        <section className="min-h-screen bg-[url('https://i.pinimg.com/736x/2d/35/1f/2d351f0091d46a9d6440ad3b34760350.jpg')] 
+            text-slate-900 dark:bg-slate-950 dark:text-slate-100 w-full min-w-0">
         <a href="#main-content"
             className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 bg-red-600 text-white p-3 rounded"
             onClick={event => {

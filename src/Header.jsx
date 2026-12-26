@@ -1,23 +1,18 @@
 import { NavLink } from "react-router";
 import { useTeamContext } from "./TeamContext";
 
-function Header({
-    theme,
-    toggleTheme,
-    dataMode,
-    setDataMode
-    }) {
-
+function Header({ theme, toggleTheme, dataMode, setDataMode }) {
     const linkStyle = ({ isActive }) =>
+    `px-4 py-2 rounded-lg border font-medium transition-colors ${
         isActive
-            ? "font-bold border-b-2 border-red-600"
-            : "hover:text-red-600";
+            ? "bg-red-600 text-white border-red-600"
+            : "bg-white text-black border-slate-300 hover:bg-red-200"
+    }`;
     const { teamIds } = useTeamContext();
     const teamCount = teamIds.length;
 
     return (
-        <header className="border-b bg-white p-4
-                        dark:bg-slate-900 dark:border-slate-700">
+        <header className="border-b bg-white p-4 dark:bg-slate-900 dark:border-slate-700">
 
             <div className="flex items-center gap-3">
                 <span className="relative flex h-8 w-8 items-center justify-center rounded-full border-2 border-slate-900 bg-white">
@@ -25,54 +20,58 @@ function Header({
                     <span className="relative h-3 w-3 rounded-full border-2 border-slate-900 bg-red-600" />
                 </span>
 
-                <span className="text-xl font-bold">
+                <span className="text-4xl font-bold">
                     Pokédex Field Guide
                 </span>
             </div>
 
+        <div className="flex flex-row justify-between">
             <nav aria-label="Main navigation"
                 className="flex flex-wrap gap-4 mt-4">
+                
+                
+                
                 <NavLink to="/" end className={linkStyle}>
                     Field Guide
                 </NavLink>
 
                 <NavLink to="/team" className={linkStyle}>
-                    Team Builder ({teamCount})
+                    My Team ({teamCount})
                 </NavLink>
 
                 <NavLink to="/compare" className={linkStyle}>
-                    Compare
+                    Compare Pokémon
                 </NavLink>
 
                 <NavLink to="/quiz" className={linkStyle}>
-                    Quiz
+                    'Who's That Pokémon?' Quiz
                 </NavLink>
             </nav>
 
             <button
                 type="button"
                 onClick={toggleTheme}
-                className="mt-4 border rounded-md px-3 py-2
-                    bg-slate-100 dark:bg-slate-800">
+                className="mt-4 border rounded-md px-3 py-2 bg-slate-100 dark:bg-slate-800">
                 {theme === "light" ? "Dark mode" : "Light mode"}
+                🔅
             </button>
-            <div className="mt-4 flex items-center gap-2">
+        </div>
 
+            <div className="mt-4 flex items-center gap-2">
                 <label htmlFor="data-mode">
                     Data source:
                 </label>
-
                 <select
                     id="data-mode"
                     value={dataMode}
                     onChange={event => setDataMode(event.target.value)}
                     className="border rounded-md px-3 py-2
                         bg-white dark:bg-slate-800">
-                <option value="live">Live data</option>
-                <option value="sample">Sample data</option>
+                <   option value="live">Live data</option>
+                    <option value="sample">Sample data</option>
                 </select>
-
             </div>
+
         </header>
     );
 }
