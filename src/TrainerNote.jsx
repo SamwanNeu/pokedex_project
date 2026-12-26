@@ -1,12 +1,11 @@
 import { useRef, useEffect, useState } from 'react'
 import { useOutletContext } from 'react-router'
 
-  const NOTE_KEY = "pokedex-note";
-
-  const emptyDraft = { pokemonId: "", title: "", text: ""}
-  const fieldClass = "block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 aria-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
-  const buttonClass = "rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
-  const errorClass = "text-sm text-red-700"
+const NOTE_KEY = "pokedex-note";
+const emptyDraft = { pokemonId: "", title: "", text: ""}
+const fieldClass = "block w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 aria-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+const buttonClass = "rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+const errorClass = "text-sm text-red-700"
 
   function TrainerNote() {
     const { roster } = useOutletContext();
@@ -132,8 +131,7 @@ import { useOutletContext } from 'react-router'
                 value={draft.pokemonId}
                 onChange={event => setDraft({ ...draft, pokemonId: event.target.value })}
                 aria-invalid={Boolean(errors.pokemonId)}
-                aria-describedby={errors.pokemonId ? "notebook-pokemon-error" : undefined}
-              >
+                aria-describedby={errors.pokemonId ? "notebook-pokemon-error" : undefined}>
                 <option value="">Choose a Pokémon</option>
                 {roster.map(pokemon => (
                     <option key={pokemon.id} value={pokemon.id}>
@@ -155,8 +153,7 @@ import { useOutletContext } from 'react-router'
                 value={draft.title}
                 onChange={event => setDraft({ ...draft, title: event.target.value })}
                 aria-invalid={Boolean(errors.title)}
-                aria-describedby={errors.title ? "notebook-title-error" : undefined}
-              />
+                aria-describedby={errors.title ? "notebook-title-error" : undefined}/>
               {errors.title && (
                 <p id="notebook-title-error" role="alert" className={errorClass}>{errors.title}</p>
               )}
@@ -172,8 +169,7 @@ import { useOutletContext } from 'react-router'
                 value={draft.text}
                 onChange={event => setDraft({ ...draft, text: event.target.value })}
                 aria-invalid={Boolean(errors.text)}
-                aria-describedby={errors.text ? "notebook-text-error notebook-count" : "notebook-count"}
-              />
+                aria-describedby={errors.text ? "notebook-text-error notebook-count" : "notebook-count"}/>
               {errors.text && (
                 <p id="notebook-text-error" role="alert" className={errorClass}>{errors.text}</p>
               )}

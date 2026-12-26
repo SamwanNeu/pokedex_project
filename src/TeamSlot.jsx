@@ -6,58 +6,48 @@ export default function TeamSlot({ pokemon, slot, onRemove }) {
     return (
         <article className="border rounded-xl p-4 space-y-3
             bg-white dark:bg-slate-800">
-
-            <p className="text-sm text-slate-500 dark:text-slate-400">
-                Slot {slot}
-            </p>
+            <p className="text-sm text-slate-500 dark:text-slate-400">Slot {slot}</p>
 
             {pokemon ? (
-                <>
+                <div>
                     {pokemon.image && (
                         <img
                             src={pokemon.image}
                             alt={pokemon.name}
-                            className="w-full h-36 object-contain"
-                        />
+                            className="w-full h-36 object-contain"/>
                     )}
 
-                    <h2 className="text-lg font-bold capitalize">
-                        {pokemon.name}
-                    </h2>
-
+                    <h2 className="text-lg font-bold capitalize">{pokemon.name}</h2>
                     {pokemon.unavailable ? (
                         <p className="text-sm">
                             Pokémon information unavailable.
                         </p>
                     ) : (
-                        <>
+                        <div>
                             <div className="flex flex-wrap gap-2">
                                 {pokemon.types.map(type => (
                                     <TypeBadge key={type} type={type} />
                                 ))}
                             </div>
-
                             <p>BST: {pokemon.bst}</p>
-                        </>
+                        </div>
                     )}
 
                     <Link
                         to={`/pokemon/${pokemon.id}`}
                         state={{ from: "/team" }}
-                        className="block border rounded-md p-2 text-center"
-                    >
-                        View Pokémon
+                        className="block border rounded-md p-2 text-center">
+                    View Pokémon
                     </Link>
 
                     <button
                         type="button"
                         onClick={() => onRemove(pokemon.id)}
                         className="w-full rounded-md p-2
-                            bg-red-600 text-white hover:bg-red-700"
-                    >
-                        Remove
+                            bg-red-600 text-white hover:bg-red-700">
+                    Remove
                     </button>
-                </>
+                </div>
             ) : (
                 <div className="min-h-64 flex flex-col
                     items-center justify-center gap-3">
