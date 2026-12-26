@@ -1,0 +1,1123 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "type": "Grass / Poison",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "description": "A strange seed was planted on its back at birth. The plant sprouts and grows with this POKéMON.",
+    "group": "Kanto Starters",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "height": 0.7,
+    "weight": 6.9,
+    "abilities": [
+      "overgrow",
+      "chlorophyll"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 45
+      },
+      {
+        "name": "attack",
+        "value": 49
+      },
+      {
+        "name": "defense",
+        "value": 49
+      },
+      {
+        "name": "special-attack",
+        "value": 65
+      },
+      {
+        "name": "special-defense",
+        "value": 65
+      },
+      {
+        "name": "speed",
+        "value": 45
+      }
+    ],
+    "bst": 318
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "type": "Grass / Poison",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "description": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+    "height": 1,
+    "weight": 13,
+    "abilities": [
+      "overgrow",
+      "chlorophyll"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 60
+      },
+      {
+        "name": "attack",
+        "value": 62
+      },
+      {
+        "name": "defense",
+        "value": 63
+      },
+      {
+        "name": "special-attack",
+        "value": 80
+      },
+      {
+        "name": "special-defense",
+        "value": 80
+      },
+      {
+        "name": "speed",
+        "value": 60
+      }
+    ],
+    "bst": 405
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "type": "Grass / Poison",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "description": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+    "height": 2,
+    "weight": 100,
+    "abilities": [
+      "overgrow",
+      "chlorophyll"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 80
+      },
+      {
+        "name": "attack",
+        "value": 82
+      },
+      {
+        "name": "defense",
+        "value": 83
+      },
+      {
+        "name": "special-attack",
+        "value": 100
+      },
+      {
+        "name": "special-defense",
+        "value": 100
+      },
+      {
+        "name": "speed",
+        "value": 80
+      }
+    ],
+    "bst": 525
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "type": "Fire",
+    "types": [
+      "fire"
+    ],
+    "description": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+    "group": "Kanto Starters",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "height": 0.6,
+    "weight": 8.5,
+    "abilities": [
+      "blaze",
+      "solar-power"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 39
+      },
+      {
+        "name": "attack",
+        "value": 52
+      },
+      {
+        "name": "defense",
+        "value": 43
+      },
+      {
+        "name": "special-attack",
+        "value": 60
+      },
+      {
+        "name": "special-defense",
+        "value": 50
+      },
+      {
+        "name": "speed",
+        "value": 65
+      }
+    ],
+    "bst": 309
+  },
+  {
+    "id": 5,
+    "name": "charmeleon",
+    "type": "Fire",
+    "types": [
+      "fire"
+    ],
+    "description": "When it swings its burning tail, it elevates the temperature to unbearably high levels.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+    "height": 1.1,
+    "weight": 19,
+    "abilities": [
+      "blaze",
+      "solar-power"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 58
+      },
+      {
+        "name": "attack",
+        "value": 64
+      },
+      {
+        "name": "defense",
+        "value": 58
+      },
+      {
+        "name": "special-attack",
+        "value": 80
+      },
+      {
+        "name": "special-defense",
+        "value": 65
+      },
+      {
+        "name": "speed",
+        "value": 80
+      }
+    ],
+    "bst": 405
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "type": "Fire / Flying",
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "description": "Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+    "height": 1.7,
+    "weight": 90.5,
+    "abilities": [
+      "blaze",
+      "solar-power"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 78
+      },
+      {
+        "name": "attack",
+        "value": 84
+      },
+      {
+        "name": "defense",
+        "value": 78
+      },
+      {
+        "name": "special-attack",
+        "value": 109
+      },
+      {
+        "name": "special-defense",
+        "value": 85
+      },
+      {
+        "name": "speed",
+        "value": 100
+      }
+    ],
+    "bst": 534
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "type": "Water",
+    "types": [
+      "water"
+    ],
+    "description": "After birth, its back swells and hardens into a shell. Powerfully sprays foam from its mouth.",
+    "group": "Kanto Starters",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "height": 0.5,
+    "weight": 9,
+    "abilities": [
+      "torrent",
+      "rain-dish"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 44
+      },
+      {
+        "name": "attack",
+        "value": 48
+      },
+      {
+        "name": "defense",
+        "value": 65
+      },
+      {
+        "name": "special-attack",
+        "value": 50
+      },
+      {
+        "name": "special-defense",
+        "value": 64
+      },
+      {
+        "name": "speed",
+        "value": 43
+      }
+    ],
+    "bst": 314
+  },
+  {
+    "id": 8,
+    "name": "wartortle",
+    "type": "Water",
+    "types": [
+      "water"
+    ],
+    "description": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+    "height": 1,
+    "weight": 22.5,
+    "abilities": [
+      "torrent",
+      "rain-dish"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 59
+      },
+      {
+        "name": "attack",
+        "value": 63
+      },
+      {
+        "name": "defense",
+        "value": 80
+      },
+      {
+        "name": "special-attack",
+        "value": 65
+      },
+      {
+        "name": "special-defense",
+        "value": 80
+      },
+      {
+        "name": "speed",
+        "value": 58
+      }
+    ],
+    "bst": 405
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "type": "Water",
+    "types": [
+      "water"
+    ],
+    "description": "A brutal POKéMON with pressurized water jets on its shell. They are used for high speed tackles.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "height": 1.6,
+    "weight": 85.5,
+    "abilities": [
+      "torrent",
+      "rain-dish"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 79
+      },
+      {
+        "name": "attack",
+        "value": 83
+      },
+      {
+        "name": "defense",
+        "value": 100
+      },
+      {
+        "name": "special-attack",
+        "value": 85
+      },
+      {
+        "name": "special-defense",
+        "value": 105
+      },
+      {
+        "name": "speed",
+        "value": 78
+      }
+    ],
+    "bst": 530
+  },
+  {
+    "id": 10,
+    "name": "caterpie",
+    "type": "Bug",
+    "types": [
+      "bug"
+    ],
+    "description": "Its short feet are tipped with suction pads that enable it to tirelessly climb slopes and walls.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+    "height": 0.3,
+    "weight": 2.9,
+    "abilities": [
+      "shield-dust",
+      "run-away"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 45
+      },
+      {
+        "name": "attack",
+        "value": 30
+      },
+      {
+        "name": "defense",
+        "value": 35
+      },
+      {
+        "name": "special-attack",
+        "value": 20
+      },
+      {
+        "name": "special-defense",
+        "value": 20
+      },
+      {
+        "name": "speed",
+        "value": 45
+      }
+    ],
+    "bst": 195
+  },
+  {
+    "id": 15,
+    "name": "beedrill",
+    "type": "Bug / Poison",
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "description": "Flies at high speed and attacks using its large venomous stingers on its forelegs and tail.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+    "height": 1,
+    "weight": 29.5,
+    "abilities": [
+      "swarm",
+      "sniper"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 65
+      },
+      {
+        "name": "attack",
+        "value": 90
+      },
+      {
+        "name": "defense",
+        "value": 40
+      },
+      {
+        "name": "special-attack",
+        "value": 45
+      },
+      {
+        "name": "special-defense",
+        "value": 80
+      },
+      {
+        "name": "speed",
+        "value": 75
+      }
+    ],
+    "bst": 395
+  },
+  {
+    "id": 18,
+    "name": "pidgeot",
+    "type": "Normal / Flying",
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "description": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+    "height": 1.5,
+    "weight": 39.5,
+    "abilities": [
+      "keen-eye",
+      "tangled-feet",
+      "big-pecks"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 83
+      },
+      {
+        "name": "attack",
+        "value": 80
+      },
+      {
+        "name": "defense",
+        "value": 75
+      },
+      {
+        "name": "special-attack",
+        "value": 70
+      },
+      {
+        "name": "special-defense",
+        "value": 70
+      },
+      {
+        "name": "speed",
+        "value": 101
+      }
+    ],
+    "bst": 479
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "type": "Electric",
+    "types": [
+      "electric"
+    ],
+    "description": "When several of these POKéMON gather, their electricity could build and cause lightning storms.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "height": 0.4,
+    "weight": 6,
+    "abilities": [
+      "static",
+      "lightning-rod"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 35
+      },
+      {
+        "name": "attack",
+        "value": 55
+      },
+      {
+        "name": "defense",
+        "value": 40
+      },
+      {
+        "name": "special-attack",
+        "value": 50
+      },
+      {
+        "name": "special-defense",
+        "value": 50
+      },
+      {
+        "name": "speed",
+        "value": 90
+      }
+    ],
+    "bst": 320
+  },
+  {
+    "id": 37,
+    "name": "vulpix",
+    "type": "Fire",
+    "types": [
+      "fire"
+    ],
+    "description": "At the time of birth, it has just one tail. The tail splits from its tip as it grows older.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+    "height": 0.6,
+    "weight": 9.9,
+    "abilities": [
+      "flash-fire",
+      "drought"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 38
+      },
+      {
+        "name": "attack",
+        "value": 41
+      },
+      {
+        "name": "defense",
+        "value": 40
+      },
+      {
+        "name": "special-attack",
+        "value": 50
+      },
+      {
+        "name": "special-defense",
+        "value": 65
+      },
+      {
+        "name": "speed",
+        "value": 65
+      }
+    ],
+    "bst": 299
+  },
+  {
+    "id": 39,
+    "name": "jigglypuff",
+    "type": "Normal / Fairy",
+    "types": [
+      "normal",
+      "fairy"
+    ],
+    "description": "When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+    "height": 0.5,
+    "weight": 5.5,
+    "abilities": [
+      "cute-charm",
+      "competitive",
+      "friend-guard"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 115
+      },
+      {
+        "name": "attack",
+        "value": 45
+      },
+      {
+        "name": "defense",
+        "value": 20
+      },
+      {
+        "name": "special-attack",
+        "value": 45
+      },
+      {
+        "name": "special-defense",
+        "value": 25
+      },
+      {
+        "name": "speed",
+        "value": 20
+      }
+    ],
+    "bst": 270
+  },
+  {
+    "id": 54,
+    "name": "psyduck",
+    "type": "Water",
+    "types": [
+      "water"
+    ],
+    "description": "While lulling its enemies with its vacant look, this wily POKéMON will use psychokinetic powers.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+    "height": 0.8,
+    "weight": 19.6,
+    "abilities": [
+      "damp",
+      "cloud-nine",
+      "swift-swim"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 50
+      },
+      {
+        "name": "attack",
+        "value": 52
+      },
+      {
+        "name": "defense",
+        "value": 48
+      },
+      {
+        "name": "special-attack",
+        "value": 65
+      },
+      {
+        "name": "special-defense",
+        "value": 50
+      },
+      {
+        "name": "speed",
+        "value": 55
+      }
+    ],
+    "bst": 320
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "type": "Psychic",
+    "types": [
+      "psychic"
+    ],
+    "description": "Its brain can out­ perform a super­ computer. Its intelligence quotient is said to be 5,000.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+    "height": 1.5,
+    "weight": 48,
+    "abilities": [
+      "synchronize",
+      "inner-focus",
+      "magic-guard"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 55
+      },
+      {
+        "name": "attack",
+        "value": 50
+      },
+      {
+        "name": "defense",
+        "value": 45
+      },
+      {
+        "name": "special-attack",
+        "value": 135
+      },
+      {
+        "name": "special-defense",
+        "value": 95
+      },
+      {
+        "name": "speed",
+        "value": 120
+      }
+    ],
+    "bst": 500
+  },
+  {
+    "id": 68,
+    "name": "machamp",
+    "type": "Fighting",
+    "types": [
+      "fighting"
+    ],
+    "description": "Using its heavy muscles, it throws powerful punches that can send the victim clear over the horizon.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+    "height": 1.6,
+    "weight": 130,
+    "abilities": [
+      "guts",
+      "no-guard",
+      "steadfast"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 90
+      },
+      {
+        "name": "attack",
+        "value": 130
+      },
+      {
+        "name": "defense",
+        "value": 80
+      },
+      {
+        "name": "special-attack",
+        "value": 65
+      },
+      {
+        "name": "special-defense",
+        "value": 85
+      },
+      {
+        "name": "speed",
+        "value": 55
+      }
+    ],
+    "bst": 505
+  },
+  {
+    "id": 74,
+    "name": "geodude",
+    "type": "Rock / Ground",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "description": "Found in fields and mountains. Mistaking them for boulders, people often step or trip on them.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+    "height": 0.4,
+    "weight": 20,
+    "abilities": [
+      "rock-head",
+      "sturdy",
+      "sand-veil"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 40
+      },
+      {
+        "name": "attack",
+        "value": 80
+      },
+      {
+        "name": "defense",
+        "value": 100
+      },
+      {
+        "name": "special-attack",
+        "value": 30
+      },
+      {
+        "name": "special-defense",
+        "value": 30
+      },
+      {
+        "name": "speed",
+        "value": 20
+      }
+    ],
+    "bst": 300
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "type": "Ghost / Poison",
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "description": "Under a full moon, this POKéMON likes to mimic the shadows of people and laugh at their fright.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+    "height": 1.5,
+    "weight": 40.5,
+    "abilities": [
+      "cursed-body"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 60
+      },
+      {
+        "name": "attack",
+        "value": 65
+      },
+      {
+        "name": "defense",
+        "value": 60
+      },
+      {
+        "name": "special-attack",
+        "value": 130
+      },
+      {
+        "name": "special-defense",
+        "value": 75
+      },
+      {
+        "name": "speed",
+        "value": 110
+      }
+    ],
+    "bst": 500
+  },
+  {
+    "id": 95,
+    "name": "onix",
+    "type": "Rock / Ground",
+    "types": [
+      "rock",
+      "ground"
+    ],
+    "description": "As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+    "height": 8.8,
+    "weight": 210,
+    "abilities": [
+      "rock-head",
+      "sturdy",
+      "weak-armor"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 35
+      },
+      {
+        "name": "attack",
+        "value": 45
+      },
+      {
+        "name": "defense",
+        "value": 160
+      },
+      {
+        "name": "special-attack",
+        "value": 30
+      },
+      {
+        "name": "special-defense",
+        "value": 45
+      },
+      {
+        "name": "speed",
+        "value": 70
+      }
+    ],
+    "bst": 385
+  },
+  {
+    "id": 131,
+    "name": "lapras",
+    "type": "Water / Ice",
+    "types": [
+      "water",
+      "ice"
+    ],
+    "description": "A POKéMON that has been over­ hunted almost to extinction. It can ferry people across the water.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+    "height": 2.5,
+    "weight": 220,
+    "abilities": [
+      "water-absorb",
+      "shell-armor",
+      "hydration"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 130
+      },
+      {
+        "name": "attack",
+        "value": 85
+      },
+      {
+        "name": "defense",
+        "value": 80
+      },
+      {
+        "name": "special-attack",
+        "value": 85
+      },
+      {
+        "name": "special-defense",
+        "value": 95
+      },
+      {
+        "name": "speed",
+        "value": 60
+      }
+    ],
+    "bst": 535
+  },
+  {
+    "id": 133,
+    "name": "eevee",
+    "type": "Normal",
+    "types": [
+      "normal"
+    ],
+    "description": "Its genetic code is irregular. It may mutate if it is exposed to radiation from element STONEs.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "height": 0.3,
+    "weight": 6.5,
+    "abilities": [
+      "run-away",
+      "adaptability",
+      "anticipation"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 55
+      },
+      {
+        "name": "attack",
+        "value": 55
+      },
+      {
+        "name": "defense",
+        "value": 50
+      },
+      {
+        "name": "special-attack",
+        "value": 45
+      },
+      {
+        "name": "special-defense",
+        "value": 65
+      },
+      {
+        "name": "speed",
+        "value": 55
+      }
+    ],
+    "bst": 325
+  },
+  {
+    "id": 143,
+    "name": "snorlax",
+    "type": "Normal",
+    "types": [
+      "normal"
+    ],
+    "description": "Very lazy. Just eats and sleeps. As its rotund bulk builds, it becomes steadily more slothful.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "height": 2.1,
+    "weight": 460,
+    "abilities": [
+      "immunity",
+      "thick-fat",
+      "gluttony"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 160
+      },
+      {
+        "name": "attack",
+        "value": 110
+      },
+      {
+        "name": "defense",
+        "value": 65
+      },
+      {
+        "name": "special-attack",
+        "value": 65
+      },
+      {
+        "name": "special-defense",
+        "value": 110
+      },
+      {
+        "name": "speed",
+        "value": 30
+      }
+    ],
+    "bst": 540
+  },
+  {
+    "id": 149,
+    "name": "dragonite",
+    "type": "Dragon / Flying",
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "description": "An extremely rarely seen marine POKéMON. Its intelligence is said to match that of humans.",
+    "group": "Other Kanto Pokemon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+    "height": 2.2,
+    "weight": 210,
+    "abilities": [
+      "inner-focus",
+      "multiscale"
+    ],
+    "stats": [
+      {
+        "name": "hp",
+        "value": 91
+      },
+      {
+        "name": "attack",
+        "value": 134
+      },
+      {
+        "name": "defense",
+        "value": 95
+      },
+      {
+        "name": "special-attack",
+        "value": 100
+      },
+      {
+        "name": "special-defense",
+        "value": 100
+      },
+      {
+        "name": "speed",
+        "value": 80
+      }
+    ],
+    "bst": 600
+  }
+]
