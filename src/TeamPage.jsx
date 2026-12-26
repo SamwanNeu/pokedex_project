@@ -31,13 +31,13 @@ export default function TeamPage() {
     return (
         <section className="border bg-red-100 m-10 space-y-6 p-10 rounded-4xl">
 
-            <h1 className="text-5xl font-bold">My Team</h1>
+            <h1 className="text-5xl font-bold dark:text-black">My Team</h1>
 
             <p className="text-slate-600 dark:text-slate-400 text-2xl">
                 Build your team of up to six Pokémon.
             </p>
 
-            <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center justify-between gap-3 dark:text-slate-400">
                 <p role="status" className="font-medium">
                     Team members: {teamIds.length} / {MAX_TEAM_SIZE}
                 </p>

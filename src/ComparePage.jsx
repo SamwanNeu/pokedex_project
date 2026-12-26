@@ -61,9 +61,9 @@ export default function ComparePage() {
     const selectClass = "w-full border rounded-md p-3 bg-white dark:bg-slate-900";
 
     return (
-        <section className="panel space-y-6 m-5 mr-10 ml-10">
+        <section className="border bg-red-100 rounded-4xl space-y-6 p-5 m-5 mr-10 ml-10">
 
-            <h1 className="text-3xl font-bold">Compare Pokémon</h1>
+            <h1 className="text-4xl font-bold dark: text-black">Compare Pokémon</h1>
             <p className="text-slate-600 dark:text-slate-400">
                 Select two Pokémon to compare their stats,
                 types and strengths.</p>
@@ -71,7 +71,7 @@ export default function ComparePage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
                 <label className="space-y-2">
-                    <span className="block font-medium">
+                    <span className="block text-xl font-medium dark: text-black">
                         First Pokémon</span>
                     <select
                         value={firstId}
@@ -91,7 +91,7 @@ export default function ComparePage() {
 
                 <label className="space-y-2">
 
-                    <span className="block font-medium">
+                    <span className="block text-xl font-medium dark: text-black">
                         Second Pokémon
                     </span>
 
@@ -167,7 +167,7 @@ export default function ComparePage() {
 
                 </div>
             ) : (
-                <p className="border rounded-xl p-5 text-center">
+                <p className="border rounded-xl p-5 text-center dark: text-black">
                     Select two Pokémon to begin comparing.</p>
             )}
 
