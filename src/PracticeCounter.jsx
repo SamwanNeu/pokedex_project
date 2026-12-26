@@ -5,19 +5,11 @@ export default function PracticeCounter() {
     const [ count, setCount ] = useState(1);
     
     function addOne() {
-        if (count >= 5) {
-            count = 5;
-        } else {
-        setCount(previousCount => previousCount + 1);
-        }
+        setCount(prev => Math.min(prev + 1, 5));
     }
 
     function minusOne() {
-        if (count <= 0) {
-            count = 0;
-        } else {
-            setCount(previousCount => previousCount - 1);
-        }
+        setCount(prev => Math.max(prev - 1, 0));
     }
 
     function resetOne() {
